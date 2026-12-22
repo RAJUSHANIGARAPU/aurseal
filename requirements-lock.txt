@@ -19,7 +19,7 @@ pluggy==1.7.0
 pre_commit==4.7.0
 pyee==13.0.1
 Pygments==2.21.0
-pypdf==6.21.2
+pypdf==7.2.0
 pytest==9.1.1
 pytest-base-url==2.1.0
 pytest-playwright==0.10.0
